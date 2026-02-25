@@ -1,0 +1,13 @@
+// reversible bubble sort over array a of size n (assumes n variable)
+// the pattern unrolls simple algorithm; user must supply n and array a
+i = 0;
+while i do
+    j = 0;
+    while j do
+        t = a[j];
+        a[j] = a[j+1];
+        a[j+1] = t;
+        j = j - 1;
+    od;
+    i = i - 1;
+od;

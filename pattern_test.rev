@@ -1,0 +1,4 @@
+use pattern inc from "patterns/inc.rev";
+x = 10;
+inc;
+print x;

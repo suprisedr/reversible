@@ -1,0 +1,27 @@
+array a[5];
+array b[3];
+x = 0;
+while x do
+    a[x] = x;
+    x = x - 1;
+od;
+// compute sum of first 5 elements
+s = 0;
+idx = 5;
+while idx do
+    idx = idx - 1;
+    s = s + a[idx];
+od;
+print s;
+
+// sort using bubble pattern
+use pattern bubble from "patterns/bubble.rev";
+// set n to 5 and fill array again
+n = 5;
+ k = 0;
+ while k < n do
+     a[k] = n - k;
+     k = k + 1;
+ od;
+// run bubble sort (pattern invocation)
+bubble;

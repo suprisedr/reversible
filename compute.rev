@@ -1,0 +1,8 @@
+x = 8;
+compute
+  y = x + 2;
+  z = y * 3;
+uncompute;
+//print x;
+//print y;
+//print z;

@@ -1,0 +1,6 @@
+x = 0;
+if x then
+    y = 1;
+else
+    y = y + 2;
+fi;
